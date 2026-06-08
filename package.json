@@ -1,0 +1,13 @@
+{
+  "name": "personal-budget-tracker-root",
+  "version": "1.0.0",
+  "description": "Kişisel Bütçe Takip Web Uygulaması - Kök Yönetim",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "backend": "npm start --prefix backend",
+    "backend-dev": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "build-frontend": "npm run build --prefix frontend"
+  }
+}
